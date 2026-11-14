@@ -1,4 +1,4 @@
-# SillyPad Games
+# Sillypad Games
 
 **We build worlds from data. The engine renders them.**
 
@@ -6,11 +6,11 @@ Every wall, platform, tree, and waterfall in our games is defined in a declarati
 
 ---
 
-## What We Ship
+## FrogMog
 
-A **100-player frog battle royale** built in Godot 4. A 200-meter living civilization with 12 NPCs, patrol routes, lore, and a 25-meter ancient tree at its center. 5000+ blocks defined as data, rendered at runtime through a composable pipeline. One system for hand-crafted villages and procedural forests alike.
+FrogMog is an online party night. Take your team of frogs from basketball to a race, then paintball, then horseshoes, and come back out into the Mother Tree. Coming soon to Early Access on Steam.
 
-We built the **tooling** to make AI agents first-class collaborators in game development — visual capture, input simulation, and structured iteration loops that let agents see and interact with 3D scenes.
+[Wishlist on Steam](https://store.steampowered.com/app/5083000/FrogMog) · [frogmog.fun](https://frogmog.fun) · [Discord](https://discord.gg/mTaZ67wf4U) · [YouTube](https://www.youtube.com/@SillyPadGames) · [X](https://x.com/sillypadgames) · [TikTok](https://www.tiktok.com/@sillypadgames)
 
 ---
 
@@ -35,4 +35,4 @@ We built the **tooling** to make AI agents first-class collaborators in game dev
 
 ---
 
-*Two devs. One world. Godot 4 · Declarative Architecture · AI-Native Tooling*
+*Two people. One world. Godot 4.6.*
